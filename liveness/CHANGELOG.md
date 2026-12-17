@@ -1,3 +1,16 @@
+## [Release 1.14.0](https://github.com/aws-amplify/amplify-ui-android/releases/tag/release_liveness_v1.14.0)
+
+### Features
+- **all:**
+  - raise compileSdk to 37 ([#402](https://github.com/aws-amplify/amplify-ui-android/issues/402))
+  - bump Kotlin to 2.4.21 ([#427](https://github.com/aws-amplify/amplify-ui-android/issues/427))
+  - raise compileSdk to 37.2 ([#428](https://github.com/aws-amplify/amplify-ui-android/issues/428))
+
+### Bug Fixes
+- **all:** remove global enum keep rule from consumer ProGuard rules ([#436](https://github.com/aws-amplify/amplify-ui-android/issues/436))
+
+[See all changes between 1.13.0 and 1.14.0](https://github.com/aws-amplify/amplify-ui-android/compare/release_liveness_v1.13.0...release_liveness_v1.14.0)
+
 ## [Release 1.13.0](https://github.com/aws-amplify/amplify-ui-android/releases/tag/release_liveness_v1.13.0)
 
 ### Features

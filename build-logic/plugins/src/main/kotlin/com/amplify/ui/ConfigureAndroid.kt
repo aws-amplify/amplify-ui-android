@@ -21,7 +21,11 @@ internal fun Project.configureAndroid(extension: CommonExtension) {
     val sdkVersionName = findProperty("VERSION_NAME") ?: rootProject.findProperty("VERSION_NAME")
 
     extension.apply {
-        compileSdk = 37
+        compileSdk {
+            version = release(37) {
+                minorApiLevel = 2
+            }
+        }
 
         buildFeatures.apply {
             buildConfig = true
